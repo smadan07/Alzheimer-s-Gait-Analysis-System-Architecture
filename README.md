@@ -8,8 +8,6 @@
 
 > **Capstone Project Group (CPG-309)**  
 > **Department of Computer Science & Engineering, Thapar Institute of Engineering & Technology (TIET), Patiala**  
-> **Team:** Siddhita Madan, Rishabh Rajkumar Suri, Abheet Singh  
-> **Faculty Mentor:** Dr. Rohit Ahuja, Associate Professor, CSED  
 > **IP Disclosure Ref:** `TIET-CPG309-PAT-2026-01`
 
 ---
